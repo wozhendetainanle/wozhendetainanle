@@ -5,7 +5,7 @@
 
 [Homepage](https://wozhendetainanle.github.io/) &nbsp;·&nbsp; [Publications](https://wozhendetainanle.github.io/#publications) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?user=vYL7B1UAAAAJ&hl=en) &nbsp;·&nbsp; [Email](mailto:scxcl2@nottingham.edu.cn)
 
-I study visual reasoning, 3D understanding, and embodied intelligence. My current work on **RUA** asks how a robot can turn everyday instructions into actions, spot a mistake, and decide what to try next.
+I work on **RUA**. How can a robot turn an everyday instruction into a sequence of actions? When an action goes wrong, how can it tell what happened and decide what to try next?
 
 ### Research code
 
